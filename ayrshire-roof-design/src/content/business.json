@@ -1,0 +1,29 @@
+{
+  "name": "Ayrshire Domestic Cleaning Services",
+  "location": "Ayr, Scotland",
+  "phone": "07354 194260",
+  "phoneVerified": false,
+  "facebookUrl": "https://www.facebook.com/p/Ayrshire-Domestic-Cleaning-Services-61552485193024/",
+  "tagline": "Maintaining a clean and welcoming environment.",
+  "services": [
+    "Recurring cleans (weekly/fortnightly/monthly)",
+    "One-off deep cleans",
+    "Bathroom-only cleans",
+    "Oven/Microwave/Hob cleans",
+    "End-of-tenancy cleans"
+  ],
+  "pricing": [
+    {
+      "label": "Fortnightly general clean",
+      "from": 60,
+      "currency": "GBP",
+      "note": "Indicative"
+    },
+    {
+      "label": "Monthly bathroom-only clean",
+      "from": 80,
+      "currency": "GBP",
+      "note": "Indicative"
+    }
+  ]
+} 
