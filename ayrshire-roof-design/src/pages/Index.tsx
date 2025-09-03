@@ -15,7 +15,6 @@ const Index = () => {
       <ContactBar />
       <Hero />
       <BeforeAfterGallery />
-      <HomeServices />
       <HomeProcess />
       <HomeContact />
       <Footer />

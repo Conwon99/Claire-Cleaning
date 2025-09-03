@@ -62,7 +62,7 @@ const HomeServices = () => {
   ];
 
   return (
-    <section className="py-16 bg-white">
+    <section className="py-16">
       <div className="container mx-auto max-w-7xl px-4">
         {/* Section Header */}
         <motion.div
@@ -70,16 +70,13 @@ const HomeServices = () => {
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7 }}
           viewport={{ once: true, amount: 0.3 }}
-          className="text-center max-w-3xl mx-auto mb-12"
+          className="text-left max-w-3xl mb-12"
         >
-          <h2 className="text-3xl md:text-4xl font-bold text-cleaning-text mb-4">
-            Our Cleaning Services
+          <h2 className="text-3xl md:text-4xl font-bold text-cleaning-text mb-4 font-thicccboi">
+            Take a look at our professional services
           </h2>
           <p className="text-lg text-cleaning-text/80 mb-6">
             We help busy households keep things sparkling with flexible scheduling and attention to detail.
-          </p>
-          <p className="text-base text-cleaning-primary font-medium">
-            "{tagline}"
           </p>
         </motion.div>
 
@@ -98,7 +95,7 @@ const HomeServices = () => {
                   <div className="mb-3">
                     <service.icon className="w-8 h-8 text-cleaning-primary" />
                   </div>
-                  <CardTitle className="text-lg font-semibold text-cleaning-text">
+                  <CardTitle className="text-lg font-semibold text-cleaning-text font-thicccboi">
                     {service.title}
                   </CardTitle>
                 </CardHeader>
@@ -120,6 +117,23 @@ const HomeServices = () => {
           ))}
         </div>
 
+        {/* Bottom Right Image */}
+        <div className="relative">
+          <motion.div
+            initial={{ opacity: 0, scale: 0.8 }}
+            whileInView={{ opacity: 1, scale: 1 }}
+            transition={{ duration: 0.7 }}
+            viewport={{ once: true, amount: 0.3 }}
+            className="absolute bottom-0 right-0 w-48 h-48 lg:w-64 lg:h-64"
+          >
+            <img
+              src="/cleaner1.png"
+              alt="Professional cleaner at work"
+              className="w-full h-full object-cover"
+            />
+          </motion.div>
+        </div>
+
         {/* CTA */}
         <motion.div
           initial={{ opacity: 0, y: 40 }}
@@ -134,6 +148,117 @@ const HomeServices = () => {
               <ArrowRight className="w-4 h-4 ml-2" />
             </Button>
           </Link>
+        </motion.div>
+
+        {/* House Illustration & Service Areas Section */}
+        <motion.div
+          initial={{ opacity: 0, y: 40 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.7 }}
+          viewport={{ once: true, amount: 0.3 }}
+          className="mt-20 bg-white rounded-2xl shadow-lg p-8 lg:p-12"
+        >
+          <div className="grid lg:grid-cols-2 gap-12 items-center">
+            {/* Left Side - House Illustration */}
+            <div className="flex justify-center">
+              <div className="relative w-96 h-96 lg:w-[28rem] lg:h-[28rem]">
+                <img
+                  src="/houseedit.png"
+                  alt="House illustration showing different rooms and areas"
+                  className="w-full h-full object-contain"
+                />
+              </div>
+            </div>
+
+            {/* Right Side - Content */}
+            <div className="text-center lg:text-left">
+              <h3 className="text-2xl lg:text-3xl font-bold text-cleaning-text mb-6 font-thicccboi">
+                We cover all areas of your home or office
+              </h3>
+              
+              <p className="text-cleaning-text/70 mb-8 leading-relaxed">
+                From the smallest corners to the most challenging spaces, our professional cleaning service ensures every area of your property receives the attention it deserves.
+              </p>
+              
+                             {/* Service Areas Checklist */}
+               <div className="grid grid-cols-2 gap-4 mb-8">
+                 <div className="space-y-3">
+                   <div className="flex items-center space-x-3">
+                     <div className="w-5 h-5 bg-cleaning-primary rounded-full flex items-center justify-center">
+                       <svg className="w-3 h-3 text-white" fill="currentColor" viewBox="0 0 20 20">
+                         <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
+                       </svg>
+                     </div>
+                     <span className="text-cleaning-text font-medium">Bathrooms</span>
+                   </div>
+                   <div className="flex items-center space-x-3">
+                     <div className="w-5 h-5 bg-cleaning-primary rounded-full flex items-center justify-center">
+                       <svg className="w-3 h-3 text-white" fill="currentColor" viewBox="0 0 20 20">
+                         <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
+                       </svg>
+                     </div>
+                     <span className="text-cleaning-text font-medium">Kitchens</span>
+                   </div>
+                   <div className="flex items-center space-x-3">
+                     <div className="w-5 h-5 bg-cleaning-primary rounded-full flex items-center justify-center">
+                       <svg className="w-3 h-3 text-white" fill="currentColor" viewBox="0 0 20 20">
+                         <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
+                       </svg>
+                     </div>
+                     <span className="text-cleaning-text font-medium">Living Rooms</span>
+                   </div>
+                   <div className="flex items-center space-x-3">
+                     <div className="w-5 h-5 bg-cleaning-primary rounded-full flex items-center justify-center">
+                       <svg className="w-3 h-3 text-white" fill="currentColor" viewBox="0 0 20 20">
+                         <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
+                       </svg>
+                     </div>
+                     <span className="text-cleaning-text font-medium">Carpets</span>
+                   </div>
+                 </div>
+                 
+                 <div className="space-y-3">
+                   <div className="flex items-center space-x-3">
+                     <div className="w-5 h-5 bg-cleaning-primary rounded-full flex items-center justify-center">
+                       <svg className="w-3 h-3 text-white" fill="currentColor" viewBox="0 0 20 20">
+                         <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
+                       </svg>
+                     </div>
+                     <span className="text-cleaning-text font-medium">Bedrooms</span>
+                   </div>
+                   <div className="flex items-center space-x-3">
+                     <div className="w-5 h-5 bg-cleaning-primary rounded-full flex items-center justify-center">
+                       <svg className="w-3 h-3 text-white" fill="currentColor" viewBox="0 0 20 20">
+                         <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
+                       </svg>
+                     </div>
+                     <span className="text-cleaning-primary font-medium">Offices</span>
+                   </div>
+                   <div className="flex items-center space-x-3">
+                     <div className="w-5 h-5 bg-cleaning-primary rounded-full flex items-center justify-center">
+                       <svg className="w-3 h-3 text-white" fill="currentColor" viewBox="0 0 20 20">
+                         <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
+                       </svg>
+                     </div>
+                     <span className="text-cleaning-text font-medium">Businesses</span>
+                   </div>
+                   <div className="flex items-center space-x-3">
+                     <div className="w-5 h-5 bg-cleaning-primary rounded-full flex items-center justify-center">
+                       <svg className="w-3 h-3 text-white" fill="currentColor" viewBox="0 0 20 20">
+                         <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
+                       </svg>
+                     </div>
+                     <span className="text-cleaning-text font-medium">Windows</span>
+                   </div>
+                 </div>
+               </div>
+              
+              {/* CTA Button */}
+              <Button className="bg-cleaning-primary hover:bg-cleaning-primary/90 text-white px-8 py-3 text-lg">
+                Get a free quote
+              </Button>
+            </div>
+          </div>
         </motion.div>
       </div>
     </section>

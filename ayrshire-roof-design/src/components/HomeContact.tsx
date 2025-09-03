@@ -49,7 +49,7 @@ const HomeContact = () => {
           viewport={{ once: true, amount: 0.3 }}
           className="text-center max-w-3xl mx-auto mb-12"
         >
-          <h2 className="text-3xl md:text-4xl font-bold text-cleaning-text mb-4 font-inter">
+          <h2 className="text-3xl md:text-4xl font-bold text-cleaning-text mb-4 font-thicccboi">
             Get Your Free Quote
           </h2>
           <p className="text-lg text-cleaning-text/80 mb-6 font-inter">

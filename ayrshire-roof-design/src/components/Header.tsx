@@ -25,7 +25,7 @@ const Header = () => {
   };
 
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 bg-[#527e7f]/95 backdrop-blur-sm border-b border-[#527e7f] shadow-sm">
+    <header className="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-sm border-b border-gray-200 shadow-sm">
       <div className="container mx-auto max-w-7xl px-4 py-4">
         <div className="flex items-center justify-between">
           {/* Logo */}
@@ -33,7 +33,7 @@ const Header = () => {
             <img 
               src="/assets/Logo.png" 
               alt={`${name} Logo`}
-              className="h-16 w-auto brightness-0 invert"
+              className="h-16 w-auto"
             />
           </Link>
           
@@ -41,37 +41,37 @@ const Header = () => {
           <nav className="hidden md:flex items-center space-x-8">
             <Link 
               to="/"
-              className="text-white hover:text-white/80 font-inter font-medium transition-colors"
+              className="text-gray-800 hover:text-cleaning-primary font-inter font-medium transition-colors"
             >
               Home
             </Link>
             <Link 
               to="/services"
-              className="text-white hover:text-white/80 font-inter font-medium transition-colors"
+              className="text-gray-800 hover:text-cleaning-primary font-inter font-medium transition-colors"
             >
               Services
             </Link>
             <Link 
               to="/pricing"
-              className="text-white hover:text-white/80 font-inter font-medium transition-colors"
+              className="text-gray-800 hover:text-cleaning-primary font-inter font-medium transition-colors"
             >
               Pricing
             </Link>
             <Link 
               to="/reviews"
-              className="text-white hover:text-white/80 font-inter font-medium transition-colors"
+              className="text-gray-800 hover:text-cleaning-primary font-inter font-medium transition-colors"
             >
               Reviews
             </Link>
             <Link 
               to="/gallery"
-              className="text-white hover:text-white/80 font-inter font-medium transition-colors"
+              className="text-gray-800 hover:text-cleaning-primary font-inter font-medium transition-colors"
             >
               Gallery
             </Link>
             <Link 
               to="/contact"
-              className="text-white hover:text-white/80 font-inter font-medium transition-colors"
+              className="text-gray-800 hover:text-cleaning-primary font-inter font-medium transition-colors"
             >
               Contact
             </Link>
@@ -82,14 +82,14 @@ const Header = () => {
             <Button 
               variant="outline"
               onClick={handlePhoneClick}
-              className="flex items-center space-x-2 border-white text-[#527e7f] hover:bg-white hover:text-[#527e7f] rounded-lg"
+              className="flex items-center space-x-2 border-cleaning-primary text-cleaning-primary hover:bg-cleaning-primary hover:text-white rounded-lg"
             >
-              <Phone className="w-4 h-4 text-[#527e7f]" />
+              <Phone className="w-4 h-4 text-cleaning-primary" />
               <span>Call {phone}</span>
             </Button>
             <Button 
               onClick={handleFacebookClick}
-              className="bg-white hover:bg-white/90 text-[#527e7f] rounded-lg"
+              className="bg-cleaning-primary hover:bg-cleaning-primary/90 text-white rounded-lg"
             >
               Message on Facebook
             </Button>
@@ -102,9 +102,9 @@ const Header = () => {
             aria-label="Toggle mobile menu"
           >
             {isMobileMenuOpen ? (
-              <X className="w-6 h-6 text-white" />
+              <X className="w-6 h-6 text-gray-800" />
             ) : (
-              <Menu className="w-6 h-6 text-white" />
+              <Menu className="w-6 h-6 text-gray-800" />
             )}
           </button>
         </div>
@@ -115,42 +115,42 @@ const Header = () => {
             <nav className="flex flex-col space-y-4 mt-4">
               <Link 
                 to="/"
-                className="text-white hover:text-white/80 font-inter font-medium transition-colors"
+                className="text-gray-800 hover:text-cleaning-primary font-inter font-medium transition-colors"
                 onClick={() => setIsMobileMenuOpen(false)}
               >
                 Home
               </Link>
               <Link 
                 to="/services"
-                className="text-white hover:text-white/80 font-inter font-medium transition-colors"
+                className="text-gray-800 hover:text-cleaning-primary font-inter font-medium transition-colors"
                 onClick={() => setIsMobileMenuOpen(false)}
               >
                 Services
               </Link>
               <Link 
                 to="/pricing"
-                className="text-white hover:text-white/80 font-inter font-medium transition-colors"
+                className="text-gray-800 hover:text-cleaning-primary font-inter font-medium transition-colors"
                 onClick={() => setIsMobileMenuOpen(false)}
               >
                 Pricing
               </Link>
               <Link 
                 to="/reviews"
-                className="text-white hover:text-white/80 font-inter font-medium transition-colors"
+                className="text-gray-800 hover:text-cleaning-primary font-inter font-medium transition-colors"
                 onClick={() => setIsMobileMenuOpen(false)}
               >
                 Reviews
               </Link>
               <Link 
                 to="/gallery"
-                className="text-white hover:text-white/80 font-inter font-medium transition-colors"
+                className="text-gray-800 hover:text-cleaning-primary font-inter font-medium transition-colors"
                 onClick={() => setIsMobileMenuOpen(false)}
               >
                 Gallery
               </Link>
               <Link 
                 to="/contact"
-                className="text-white hover:text-white/80 font-inter font-medium transition-colors"
+                className="text-gray-800 hover:text-cleaning-primary font-inter font-medium transition-colors"
                 onClick={() => setIsMobileMenuOpen(false)}
               >
                 Contact
@@ -160,14 +160,14 @@ const Header = () => {
               <Button 
                 variant="outline"
                 onClick={handlePhoneClick}
-                className="flex items-center justify-center space-x-2 border-white text-[#527e7f] hover:bg-white hover:text-[#527e7f] rounded-lg"
+                className="flex items-center justify-center space-x-2 border-cleaning-primary text-cleaning-primary hover:bg-cleaning-primary hover:text-white rounded-lg"
               >
-                <Phone className="w-4 h-4 text-[#527e7f]" />
+                <Phone className="w-4 h-4 text-cleaning-primary" />
                 <span>Call {phone}</span>
               </Button>
               <Button 
                 onClick={handleFacebookClick}
-                className="bg-white hover:bg-white/90 text-[#527e7f] rounded-lg"
+                className="bg-cleaning-primary hover:bg-cleaning-primary/90 text-white rounded-lg"
               >
                 Message on Facebook
               </Button>

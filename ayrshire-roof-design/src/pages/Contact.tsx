@@ -81,7 +81,7 @@ const Contact = () => {
             transition={{ duration: 0.7 }}
             className="text-center max-w-3xl mx-auto"
           >
-            <h1 className="text-4xl md:text-5xl font-bold text-cleaning-text mb-6">
+            <h1 className="text-4xl md:text-5xl font-bold text-cleaning-text mb-6 font-thicccboi">
               Get in Touch
             </h1>
             <p className="text-xl text-cleaning-text/80 mb-8">
